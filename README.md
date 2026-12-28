@@ -10,7 +10,7 @@
 
 Merge-and-shrink abstraction heuristics for factored transition systems, in `no_std` Rust (with `alloc`) and without unsafe code: atomic factors, synchronized products, linear, DFP and SCC-DFP merge strategies, exact label reduction, pruning of unreachable and dead states, and exact, greedy and size-bounded goal-respecting bisimulation.
 
-Part of the [planning and search crates](https://sunsided.github.io/planning-and-search/); see also this crate's [overview page](https://sunsided.github.io/planning-and-search/crates/merge-and-shrink/).
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/merge-and-shrink/).
 
 Optimal planners such as A* need a heuristic that never overestimates the cost to the goal. Abstraction heuristics get one by mapping the huge concrete state space onto a much smaller abstract one, computing exact goal distances there, and using those distances as lower bounds. Merge-and-shrink builds such abstractions over *all* variables of a task at once, so it can capture interactions between variables that pattern databases, which project onto a few variables, cannot see.
 
